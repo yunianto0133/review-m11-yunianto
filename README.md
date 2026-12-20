@@ -51,12 +51,14 @@ Pada kasus dunia nyata seperti deteksi penipuan, akurasi 99% bisa jadi sangat bu
 
 ## 8. Uji Coba di Google Colab
 
-**Notebook yang dicoba:** *(Ganti dengan link atau nama notebook Google Colab yang Anda jalankan, misalnya notebook klasifikasi Credit Card Fraud dengan Random Forest).*
+**Notebook yang dicoba:** *Notebook klasifikasi Credit Card Fraud dengan Random Forest*
 
-*(Tempelkan screenshot hasil uji coba Anda di sini — seret file gambar ke editor GitHub saat mengedit bagian ini.)*
+<img width="1107" height="430" alt="ErrorGithub" src="https://github.com/user-attachments/assets/725cd7f5-a687-4fad-8cf8-cf1fc3e7ba73" />
 
 Catatan / kendala saat mencoba:
-> *(Tuliskan di sini jika Anda mengalami error beserta solusinya, atau tuliskan ringkasan hasil akurasi/AUPRC yang muncul di Colab.)*
+> *Error AttributeError: 'DataFrame' object has no attribute 'append' terjadi karena metode .append() telah dihapus sejak rilis Pandas versi 2.0.0 (sebelumnya sudah didegradasi/deprecated sejak versi 1.4.0).
+
+Untuk mengatasinya dapat menggunakan fungsi pd.concat() untuk menggabungkan DataFrame baru ke DataFrame utama.*
 
 ## 9. Sumber
 
